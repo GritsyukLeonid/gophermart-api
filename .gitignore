@@ -1,0 +1,7 @@
+/gophermart
+*.zip
+*.out
+.env
+.env.*
+.idea/
+.vscode/
